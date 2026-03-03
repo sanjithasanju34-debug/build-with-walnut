@@ -1,0 +1,240 @@
+.recognition-page {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.recognition-page .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+
+.send-kudos-btn {
+  background: linear-gradient(135deg, var(--secondary-teal), var(--teal-dark));
+  color: var(--white);
+  padding: 0.875rem 1.75rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: var(--shadow-lg);
+  transition: all var(--transition-fast);
+}
+
+.send-kudos-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-xl);
+}
+
+.recognition-form-container {
+  margin-bottom: 2rem;
+}
+
+.recognition-form {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-lg);
+  animation: slideDown 0.3s ease-out;
+}
+
+.recognition-form h3 {
+  font-size: 1.5rem;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+  font-size: 0.9375rem;
+}
+
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-size: 0.9375rem;
+  font-family: inherit;
+  transition: all var(--transition-fast);
+}
+
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--secondary-teal);
+  outline: none;
+}
+
+.badge-selector {
+  display: flex;
+  gap: 1rem;
+}
+
+.badge-option {
+  flex: 1;
+  padding: 0.875rem 1rem;
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: var(--white);
+  color: var(--text-primary);
+  font-weight: 500;
+  transition: all var(--transition-fast);
+}
+
+.badge-option:hover {
+  transform: translateY(-2px);
+}
+
+.badge-option.selected {
+  background: var(--bg-light);
+  border-width: 3px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+}
+
+.cancel-btn,
+.submit-btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+
+.cancel-btn {
+  background: var(--bg-light);
+  color: var(--text-secondary);
+}
+
+.cancel-btn:hover {
+  background: var(--border-color);
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, var(--secondary-teal), var(--teal-dark));
+  color: var(--white);
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.recognition-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.recognition-post {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-md);
+  transition: all var(--transition-base);
+  border-left: 4px solid var(--secondary-teal);
+}
+
+.recognition-post:hover {
+  transform: translateX(4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.recognition-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.recognition-users {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+}
+
+.recognition-users strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.recognition-badge {
+  padding: 0.375rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.recognition-message {
+  font-size: 1rem;
+  color: var(--text-primary);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+.recognition-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.recognition-date {
+  font-size: 0.875rem;
+  color: var(--text-light);
+}
+
+.like-btn {
+  background: transparent;
+  color: var(--text-secondary);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all var(--transition-fast);
+}
+
+.like-btn:hover {
+  background: rgba(20, 184, 166, 0.1);
+  color: var(--secondary-teal);
+}
+
+@media (max-width: 768px) {
+  .recognition-page .page-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .send-kudos-btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .badge-selector {
+    flex-direction: column;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+  }
+  
+  .cancel-btn,
+  .submit-btn {
+    width: 100%;
+  }
+}
