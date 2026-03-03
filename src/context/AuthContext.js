@@ -18,7 +18,7 @@ export const MOCK_USERS = [
   {
     id: 2,
     email: 'hr@simplify3x.com',
-    password: 'hr123',
+    password: 'hr12345',
     name: 'Priya Sharma',
     role: 'hr',
     department: 'Human Resources',

@@ -127,7 +127,7 @@ const Login = () => {
               <div className="form-group">
                 <label htmlFor="email">Email Address</label>
                 <div className="input-wrapper">
-                  <FiMail className="input-icon" />
+                  {/* <FiMail className="input-icon" /> */}
                   <input
                     type="email"
                     id="email"
@@ -145,7 +145,7 @@ const Login = () => {
               <div className="form-group">
                 <label htmlFor="password">Password</label>
                 <div className="input-wrapper">
-                  <FiLock className="input-icon" />
+                  {/* <FiLock className="input-icon" /> */}
                   <input
                     type={showPassword ? 'text' : 'password'}
                     id="password"
@@ -196,7 +196,7 @@ const Login = () => {
                 </button>
                 <button 
                   className="demo-btn hr"
-                  onClick={() => quickLogin('hr@simplify3x.com', 'hr123')}
+                  onClick={() => quickLogin('hr@simplify3x.com', 'hr12345')}
                   type="button"
                 >
                   👥 HR Manager
